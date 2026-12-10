@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safeo – kondomy online</title>
+<meta name="description" content="Certifikované kondomy v různých velikostech. Ceny, parametry a návod na jednom místě. Diskrétní doručení.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#">safeo</a>
+  <nav aria-label="Hlavní menu">
+    <a href="#produkty">Produkty</a>
+    <a href="#velikosti">Velikost</a>
+    <a href="#navod">Návod</a>
+    <a href="#doprava">Doprava</a>
+    <a href="#faq">Dotazy</a>
+  </nav>
+  <button class="cart-btn" id="openCart" aria-label="Otevřít košík">Košík <span id="cartCount">0</span></button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Ochrana, o které nemusíš přemýšlet.</h1>
+      <p>Sedm druhů kondomů, jasné parametry a poctivé ceny. Vyber podle šířky, tloušťky nebo materiálu a objednej s diskrétním doručením.</p>
+      <a class="btn" href="#produkty">Vybrat kondomy</a>
+    </div>
+    <div class="hero-packs" aria-hidden="true">
+      <div class="pack" style="--c:#e63e6d"></div>
+      <div class="pack" style="--c:#2b6cf0"></div>
+      <div class="pack" style="--c:#14a38b"></div>
+    </div>
+  </section>
+
+  <ul class="trust">
+    <li><strong>EN ISO 4074 a CE</strong> každá šarže elektronicky testována</li>
+    <li><strong>Diskrétní balík</strong> bez loga na krabici i na dokladu</li>
+    <li><strong>Doprava zdarma</strong> od 599 Kč</li>
+    <li><strong>Expirace 5 let</strong> od data výroby</li>
+  </ul>
+
+  <section id="produkty" class="wrap">
+    <div class="section-head">
+      <h2>Produkty</h2>
+      <div class="tools">
+        <div class="filters" id="filters" role="group" aria-label="Filtr produktů"></div>
+        <label class="sort">Řadit
+          <select id="sort">
+            <option value="default">Doporučené</option>
+            <option value="asc">Nejlevnější</option>
+            <option value="desc">Nejdražší</option>
+            <option value="unit">Cena za kus</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="velikosti" class="wrap size">
+    <h2>Jak vybrat správnou velikost</h2>
+    <p class="lead">Rozhoduje šířka kondomu, ne délka. Příliš velký kondom sklouzne, příliš malý může prasknout nebo tlačit.</p>
+    <div class="size-grid">
+      <div>
+        <p>Změř obvod penisu v nejširším místě při erekci (měkkým metrem nebo provázkem) a najdi ho v tabulce.</p>
+        <table>
+          <thead><tr><th>Obvod</th><th>Šířka kondomu</th><th>Řada</th></tr></thead>
+          <tbody>
+            <tr><td>do 10 cm</td><td>49 mm</td><td>Snug</td></tr>
+            <tr><td>10 až 12 cm</td><td>52–53 mm</td><td>Classic, Ultra Thin, Texture, Latex-free</td></tr>
+            <tr><td>nad 12 cm</td><td>57 mm</td><td>XL</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note">
+        <h3>Poznámka</h3>
+        <p>Tabulka je orientační. Pokud kondom drží, nesvírá a nesklouzává, je velikost správná. Délka všech našich kondomů je 180 mm a vyhoví drtivé většině uživatelů.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="navod" class="wrap">
+    <h2>Jak kondom správně použít</h2>
+    <ol class="steps">
+      <li><h3>Zkontroluj obal</h3><p>Datum expirace a neporušený obal. Při pochybnosti použij jiný.</p></li>
+      <li><h3>Otevři opatrně</h3><p>Prsty, ne zuby ani nůžkami. Nehty a šperky můžou kondom poškodit.</p></li>
+      <li><h3>Nasaď na ztopořený penis</h3><p>Stlač špičku, aby v ní nezůstal vzduch, a srolovaný kondom nasaď na žalud.</p></li>
+      <li><h3>Rozroluj až na kořen</h3><p>Kondom nasazuj před jakýmkoli pronikáním.</p></li>
+      <li><h3>Po akci</h3><p>Přidrž kondom u kořene, vytáhni penis, kondom sundej, zauzluj a vyhoď do koše (ne do záchodu).</p></li>
+    </ol>
+    <p class="tip">S latexovými kondomy používej jen lubrikační gely na vodní nebo silikonové bázi. Oleje, krémy a vazelína latex rozrušují.</p>
+  </section>
+
+  <section id="doprava" class="wrap ship">
+    <h2>Doprava a platba</h2>
+    <table>
+      <thead><tr><th>Způsob</th><th>Cena</th><th>Doba</th></tr></thead>
+      <tbody>
+        <tr><td>Balíkovna – výdejní místo</td><td>39 Kč</td><td>1–2 pracovní dny</td></tr>
+        <tr><td>Zásilkovna</td><td>49 Kč</td><td>1–2 pracovní dny</td></tr>
+        <tr><td>Kurýr na adresu</td><td>89 Kč</td><td>1–2 pracovní dny</td></tr>
+        <tr><td>Objednávka nad 599 Kč</td><td>zdarma</td><td>–</td></tr>
+      </tbody>
+    </table>
+    <p>Platba kartou online, převodem nebo na dobírku (+30 Kč). Na obalu a dokladu je pouze neutrální název odesílatele.</p>
+  </section>
+
+  <section id="faq" class="wrap faq">
+    <h2>Časté dotazy</h2>
+    <details><summary>Chrání kondom před pohlavními nemocemi?</summary><p>Výrazně snižuje riziko přenosu HIV, kapavky nebo chlamydií. Proti nemocem přenášeným kontaktem kůže (např. HPV nebo herpes) chrání jen částečně.</p></details>
+    <details><summary>Jak dlouho kondom vydrží?</summary><p>Naše kondomy mají expiraci 5 let od výroby. Skladuj je na suchém místě při pokojové teplotě, ne v peněžence ani v autě na slunci.</p></details>
+    <details><summary>Mám alergii na latex. Co teď?</summary><p>Vyber řadu Latex-free z polyisoprenu. Je bez latexových bílkovin a je stejně certifikovaná.</p></details>
+    <details><summary>Můžu použít dva kondomy najednou?</summary><p>Ne. Třením o sebe se zvyšuje riziko prasknutí. Vždy jen jeden.</p></details>
+    <details><summary>Lze zboží vrátit?</summary><p>Z hygienických důvodů nelze vrátit zboží s porušenou původní fólií nebo krabičkou. Neotevřené balení vracíme do 14 dnů.</p></details>
+  </section>
+</main>
+
+<footer>
+  <p><strong>safeo</strong> – ukázkový e-shop. Kondomy snižují riziko nechtěného těhotenství a přenosu pohlavních infekcí, ale nikdy neposkytují 100% ochranu. Před použitím si přečti příbalový leták.</p>
+</footer>
+
+<div class="overlay" id="overlay" hidden></div>
+
+<aside class="drawer" id="drawer" aria-label="Košík" aria-hidden="true">
+  <div class="drawer-head"><h2>Košík</h2><button class="x" id="closeCart" aria-label="Zavřít košík">✕</button></div>
+  <div class="ship-bar"><p id="shipMsg"></p><div class="bar"><span id="shipFill"></span></div></div>
+  <ul id="cartList"></ul>
+  <div class="drawer-foot">
+    <div class="row"><span>Mezisoučet</span><strong id="subtotal">0 Kč</strong></div>
+    <div class="row"><span>Doprava od</span><strong id="shipping">0 Kč</strong></div>
+    <div class="row total"><span>Celkem</span><strong id="total">0 Kč</strong></div>
+    <button class="btn full" id="checkout">Pokračovat k objednávce</button>
+    <p class="msg" id="msg" role="status"></p>
+  </div>
+</aside>
+
+<dialog id="detail"></dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
